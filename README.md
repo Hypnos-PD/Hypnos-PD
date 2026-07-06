@@ -1,0 +1,30 @@
+<div align="center">
+  <img src="https://avatars.githubusercontent.com/u/177898240" width="160" height="160" alt="HypnosPD" />
+
+  <h1>HypnosPD</h1>
+  <p><strong>沈酣世味，浑如酒蠁寻酸。</strong></p>
+
+<p>
+  <a href="https://github.com/Hypnos-PD"><img src="https://img.shields.io/badge/GitHub-Hypnos--PD-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://space.bilibili.com/436179379"><img src="https://img.shields.io/badge/Bilibili-HypnosPD-00A1D6?style=flat&logo=bilibili&logoColor=white" alt="Bilibili" /></a>
+  <a href="https://steamcommunity.com/id/hypnospd"><img src="https://img.shields.io/badge/Steam-hypnospd-000000?style=flat&logo=steam&logoColor=white" alt="Steam" /></a>
+  <a href="https://afdian.com/a/hypnospd"><img src="https://img.shields.io/badge/Afdian-hypnospd-946CE6?style=flat&logo=afdian&logoColor=white" alt="Afdian" /></a>
+  <a href="mailto:hypnospd@qq.com"><img src="https://img.shields.io/badge/Email-hypnospd%40qq.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+</div>
+
+---
+
+```text
+> about
+你好，我是 HypnosPD，目前本科在读。
+有言即达，百无禁忌。
+> whoami
+user: HypnosPD
+focus: code, web, tools, games, strange little systems
+lang: zh-CN / en-US
+```
+
+---
+
