@@ -14,8 +14,6 @@
 
 </div>
 
----
-
 ```text
 > about
 你好，我是 HypnosPD，目前本科在读。
@@ -28,3 +26,22 @@ lang: zh-CN / en-US
 
 ---
 
+<details>
+<summary><code>&gt; sponsor --qr</code></summary>
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><strong>Alipay</strong><br /><img src="assets/sponsor/alipay.png" width="180" alt="Alipay sponsor QR" /></td>
+      <td align="center"><strong>WeChat</strong><br /><img src="assets/sponsor/wechat.png" width="180" alt="WeChat sponsor QR" /></td>
+      <td align="center"><strong>QQ</strong><br /><img src="assets/sponsor/qq.png" width="180" alt="QQ sponsor QR" /></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>BTC</strong><br /><img src="assets/sponsor/btc.png" width="180" alt="Bitcoin sponsor QR" /></td>
+      <td align="center"><strong>ETH</strong><br /><img src="assets/sponsor/eth.png" width="180" alt="Ethereum sponsor QR" /></td>
+      <td align="center"><strong>Solana</strong><br /><img src="assets/sponsor/solana.png" width="180" alt="Solana sponsor QR" /></td>
+    </tr>
+  </table>
+</div>
+
+</details>
