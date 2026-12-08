@@ -20,7 +20,7 @@
 有言即达，百无禁忌。
 > whoami
 user: HypnosPD
-focus: code, web, tools, games, strange little systems
+focus: code, vocaloid, absurdism, analytics & visualization, rhythm game
 lang: zh-CN / en-US
 ```
 
