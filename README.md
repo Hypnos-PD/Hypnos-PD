@@ -26,7 +26,7 @@ lang: zh-CN / en-US
 
 ---
 
-<details open>
+<details close>
 <summary><code>&gt; sponsor --qr</code></summary>
 
 <div align="center">
